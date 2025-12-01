@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Arjun R | Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f6fc;
+        }
+
+        header {
+            background: #2b6777;
+            color: white;
+            padding: 22px 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 34px;
+        }
+
+        header p {
+            margin-top: 6px;
+            font-size: 17px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 3px 12px rgba(0,0,0,0.12);
+        }
+
+        h2 {
+            color: #2b6777;
+            margin-bottom: 12px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #2b6777;
+            color: white;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 10px;
+            font-size: 14px;
+        }
+
+        .projects li {
+            margin: 10px 0;
+            padding: 10px;
+            background: #eef2f5;
+            border-left: 5px solid #2b6777;
+            border-radius: 6px;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            padding: 20px;
+            background: #2b6777;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Arjun Reddy</h1>
+    <p>Computer Science Student | Full Stack Developer | Data Science Enthusiast</p>
+</header>
+
+<div class="container">
+
+    <!-- About Section -->
+    <section>
+        <h2>About Me</h2>
+        <p>
+            I am <strong>Arjun Reddy</strong>, a B.Tech Computer Science student passionate about
+            <strong>Full Stack Development, Data Science, and Cloud Technologies</strong>.
+            This portfolio website showcases my academic and technical journey.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+        <h2>Skills</h2>
+        <div class="skills">
+            <span>Python</span>
+            <span>Java</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>MySQL</span>
+            <span>Machine Learning</span>
+            <span>Cloud Computing</span>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section>
+        <h2>Projects</h2>
+        <ul class="projects">
+            <li>📊 Student Performance Analysis using Machine Learning</li>
+            <li>🛒 E-Commerce Website using MERN Stack</li>
+            <li>☁ Cloud-Based File Storage System</li>
+        </ul>
+    </section>
+
+    <!-- Internships Section -->
+    <section>
+        <h2>Internships</h2>
+        <ul class="projects">
+            <li>💼 Data Science Intern – 1 Month</li>
+            <li>💼 Web Development Intern – 2 Months</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section>
+        <h2>Contact</h2>
+        <p><strong>Email:</strong> arjunreddy@gmail.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/arjunreddy" target="_blank">github.com/arjunreddy</a></p>
+        <p><strong>LinkedIn:</strong>
+            <a href="https://linkedin.com/in/arjun-reddy" target="_blank">
+                linkedin.com/in/arjun-reddy
+            </a>
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    © 2025 Arjun Reddy | Personal Portfolio Website
+</footer>
+
+</body>
+</html>
